@@ -11,7 +11,7 @@
         },
         "data_description": {
           "stream_url": "For example rtsp://192.168.1.50:8554/stream",
-          "snapshot_url": "Defaults to http://<same host and port>/snapshot.jpg"
+          "snapshot_url": "Defaults to http://HOST:PORT/snapshot.jpg on the same host, for example http://192.168.1.50:8554/snapshot.jpg"
         }
       }
     },
