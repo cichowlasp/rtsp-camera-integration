@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add RTSP Camera",
+        "description": "Connect to a phone running the RTSP Camera app. Two-way audio uses go2rtc (bundled with Home Assistant) to send your voice to the phone's speaker.",
+        "data": {
+          "name": "Name",
+          "stream_url": "RTSP stream URL",
+          "snapshot_url": "Snapshot URL (optional)"
+        },
+        "data_description": {
+          "stream_url": "For example rtsp://192.168.1.50:8554/stream",
+          "snapshot_url": "Defaults to http://<same host and port>/snapshot.jpg"
+        }
+      }
+    },
+    "error": {
+      "invalid_stream_url": "Enter an rtsp:// URL.",
+      "invalid_snapshot_url": "Enter an http:// or https:// URL."
+    },
+    "abort": {
+      "already_configured": "This stream is already configured."
+    }
+  }
+}
